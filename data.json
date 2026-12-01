@@ -1,8 +1,21 @@
 {
-  "updatedAt": "2026-12-01T19:09:46.499Z",
+  "updatedAt": "2026-12-01T19:20:01.242Z",
   "total": 4,
-  "active": 3,
+  "active": 4,
   "configs": [
+    {
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "orc.a56.me",
+      "sni": "orc.a56.me",
+      "country": "VN",
+      "raw": "vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#🇻🇳[openproxylist.com] vless-VN",
+      "ps": "🇻🇳[openproxylist.com] vless-VN",
+      "behindCF": false
+    },
     {
       "type": "vless",
       "server": "www.zoom.us",
