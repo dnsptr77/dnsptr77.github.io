@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-01T16:55:43.004Z",
-  "total": 3,
-  "active": 0,
-  "configs": []
+  "updatedAt": "2026-12-01T17:06:18.616Z",
+  "total": 5,
+  "active": 5,
+  "configs": [
+    {
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "orc.a56.me",
+      "sni": "orc.a56.me",
+      "country": "VN",
+      "raw": "vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#🇻🇳[openproxylist.com] vless-VN",
+      "ps": "🇻🇳[openproxylist.com] vless-VN",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "www.zoom.us",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "matrix.phonicsindia.mobi",
+      "sni": "matrix.phonicsindia.mobi",
+      "country": "SG",
+      "raw": "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?&security=tls&fp=chrome&sni=matrix.phonicsindia.mobi&type=ws&headerType=none&host=matrix.phonicsindia.mobi&path=%2F#🇸🇬[openproxylist.com] vless-SG",
+      "ps": "🇸🇬[openproxylist.com] vless-SG",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "84.235.244.108",
+      "port": 22573,
+      "tls": false,
+      "net": "ws",
+      "host": "uae.unixzone.us",
+      "sni": "uae.unixzone.us",
+      "country": "🌍",
+      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🏳[openproxylist.com] vless-",
+      "ps": "🏳[openproxylist.com] vless-",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "163.172.213.174",
+      "port": 80,
+      "tls": false,
+      "net": "ws",
+      "host": "SC-TheNetherlands2.09vpn.com",
+      "sni": "SC-TheNetherlands2.09vpn.com",
+      "country": "NL",
+      "raw": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?type=ws&host=SC-TheNetherlands2.09vpn.com&path=/vless/#🇳🇱[openproxylist.com] vless-NL",
+      "ps": "🇳🇱[openproxylist.com] vless-NL",
+      "behindCF": false
+    },
+    {
+      "type": "vmess",
+      "server": "m.cnmjin.net",
+      "port": 16622,
+      "tls": false,
+      "net": "ws",
+      "host": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
+      "sni": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
+      "country": "HK",
+      "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6Im0uY25tamluLm5ldCIsInBvcnQiOjE2NjIyLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJob3N0IjoiMzQxNmNiZTU3YjdjNTI3MzM3MjE4NTlkNGUyM2JlMzkubW9iZ3NsYi50YmNhY2hlLmNvbSIsInBhdGgiOiJcLyJ9",
+      "ps": "🇭🇰[openproxylist.com] vmess-HK",
+      "behindCF": false
+    }
+  ]
 }
