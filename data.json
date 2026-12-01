@@ -1,8 +1,21 @@
 {
-  "updatedAt": "2026-12-01T18:28:44.863Z",
+  "updatedAt": "2026-12-01T18:38:48.490Z",
   "total": 4,
-  "active": 2,
+  "active": 4,
   "configs": [
+    {
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "orc.a56.me",
+      "sni": "orc.a56.me",
+      "country": "VN",
+      "raw": "vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#🇻🇳[openproxylist.com] vless-VN",
+      "ps": "🇻🇳[openproxylist.com] vless-VN",
+      "behindCF": false
+    },
     {
       "type": "vless",
       "server": "www.zoom.us",
@@ -14,6 +27,19 @@
       "country": "SG",
       "raw": "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?&security=tls&fp=chrome&sni=matrix.phonicsindia.mobi&type=ws&headerType=none&host=matrix.phonicsindia.mobi&path=%2F#🇸🇬[openproxylist.com] vless-SG",
       "ps": "🇸🇬[openproxylist.com] vless-SG",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "84.235.244.108",
+      "port": 22573,
+      "tls": false,
+      "net": "ws",
+      "host": "uae.unixzone.us",
+      "sni": "uae.unixzone.us",
+      "country": "🌍",
+      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🏳[openproxylist.com] vless-",
+      "ps": "🏳[openproxylist.com] vless-",
       "behindCF": false
     },
     {
