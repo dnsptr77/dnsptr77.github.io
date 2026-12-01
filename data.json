@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-01T10:27:57.167Z",
+  "updatedAt": "2026-12-01T10:37:55.435Z",
   "total": 8,
-  "active": 0,
-  "configs": []
+  "active": 5,
+  "configs": [
+    {
+      "type": "vless",
+      "server": "leviko-us2619.shopingggg.ir",
+      "port": 2083,
+      "tls": true,
+      "net": "ws",
+      "host": "leviko-us2619.shopingggg.ir",
+      "sni": "onecloudstream.com",
+      "country": "CZ",
+      "raw": "vless://c514a68a-3386-44ff-a2fe-ace2de9fb204@leviko-us2619.shopingggg.ir:2083?&security=tls&fp=firefox&sni=onecloudstream.com&type=ws&headerType=none&host=leviko-us2619.shopingggg.ir&path=%2Fvless-ws#🇨🇿[openproxylist.com] vless-CZ",
+      "ps": "🇨🇿[openproxylist.com] vless-CZ",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "188.114.97.1",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "orc.a56.me",
+      "sni": "orc.a56.me",
+      "country": "TH",
+      "raw": "vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#🇹🇭[openproxylist.com] vless-TH",
+      "ps": "🇹🇭[openproxylist.com] vless-TH",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "www.visa.com",
+      "port": 2083,
+      "tls": true,
+      "net": "ws",
+      "host": "v4-77j.pages.dev",
+      "sni": "v4-77j.pages.dev",
+      "country": "SG",
+      "raw": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@www.visa.com:2083?&security=tls&fp=chrome&sni=v4-77j.pages.dev&type=ws&headerType=none&host=v4-77j.pages.dev&path=%2F#🇸🇬[openproxylist.com] vless-SG",
+      "ps": "🇸🇬[openproxylist.com] vless-SG",
+      "behindCF": false
+    },
+    {
+      "type": "vless",
+      "server": "84.235.244.108",
+      "port": 22573,
+      "tls": false,
+      "net": "ws",
+      "host": "uae.unixzone.us",
+      "sni": "uae.unixzone.us",
+      "country": "AE",
+      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪[openproxylist.com] vless-AE",
+      "ps": "🇦🇪[openproxylist.com] vless-AE",
+      "behindCF": false
+    },
+    {
+      "type": "vmess",
+      "server": "m.cnmjin.net",
+      "port": 16622,
+      "tls": false,
+      "net": "ws",
+      "host": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
+      "sni": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
+      "country": "HK",
+      "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6Im0uY25tamluLm5ldCIsInBvcnQiOjE2NjIyLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJob3N0IjoiMzQxNmNiZTU3YjdjNTI3MzM3MjE4NTlkNGUyM2JlMzkubW9iZ3NsYi50YmNhY2hlLmNvbSIsInBhdGgiOiJcLyJ9",
+      "ps": "🇭🇰[openproxylist.com] vmess-HK",
+      "behindCF": false
+    }
+  ]
 }
