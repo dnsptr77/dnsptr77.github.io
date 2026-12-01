@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T17:26:49.537Z",
+  "updatedAt": "2026-12-01T17:37:20.065Z",
   "total": 5,
-  "active": 5,
+  "active": 4,
   "configs": [
     {
       "type": "vless",
@@ -40,19 +40,6 @@
       "country": "🌍",
       "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🏳[openproxylist.com] vless-",
       "ps": "🏳[openproxylist.com] vless-",
-      "behindCF": false
-    },
-    {
-      "type": "vless",
-      "server": "163.172.213.174",
-      "port": 80,
-      "tls": false,
-      "net": "ws",
-      "host": "SC-TheNetherlands2.09vpn.com",
-      "sni": "SC-TheNetherlands2.09vpn.com",
-      "country": "NL",
-      "raw": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?type=ws&host=SC-TheNetherlands2.09vpn.com&path=/vless/#🇳🇱[openproxylist.com] vless-NL",
-      "ps": "🇳🇱[openproxylist.com] vless-NL",
       "behindCF": false
     },
     {
