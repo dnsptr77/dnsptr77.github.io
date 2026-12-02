@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-02T05:56:55.382Z",
-  "total": 16,
-  "active": 1,
-  "configs": [
-    {
-      "type": "vless",
-      "server": "84.235.244.108",
-      "port": 22573,
-      "tls": false,
-      "net": "ws",
-      "host": "uae.unixzone.us",
-      "sni": "uae.unixzone.us",
-      "country": "AE",
-      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪[openproxylist.com] vless-AE",
-      "ps": "🇦🇪[openproxylist.com] vless-AE",
-      "behindCF": false
-    }
-  ]
+  "updatedAt": "2026-12-02T06:07:08.879Z",
+  "total": 8,
+  "active": 0,
+  "configs": []
 }
