@@ -1,8 +1,21 @@
 {
-  "updatedAt": "2026-12-02T00:59:20.552Z",
-  "total": 3,
-  "active": 3,
+  "updatedAt": "2026-12-02T01:09:41.259Z",
+  "total": 9,
+  "active": 5,
   "configs": [
+    {
+      "type": "vless",
+      "server": "104.18.109.147",
+      "port": 2052,
+      "tls": false,
+      "net": "ws",
+      "host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com",
+      "sni": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com",
+      "country": "CA",
+      "raw": "vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇨🇦[openproxylist.com] vless-CA",
+      "ps": "🇨🇦[openproxylist.com] vless-CA",
+      "behindCF": true
+    },
     {
       "type": "vless",
       "server": "www.zoom.us",
@@ -17,6 +30,19 @@
       "behindCF": false
     },
     {
+      "type": "trojan",
+      "server": "www.wto.org",
+      "port": 8443,
+      "tls": true,
+      "net": "ws",
+      "host": "jiangjc.pages.dev",
+      "sni": "jiangjc.pages.dev",
+      "country": "🌍",
+      "raw": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🏳[openproxylist.com] trojan-",
+      "ps": "🏳[openproxylist.com] trojan-",
+      "behindCF": false
+    },
+    {
       "type": "vless",
       "server": "84.235.244.108",
       "port": 22573,
@@ -24,9 +50,9 @@
       "net": "ws",
       "host": "uae.unixzone.us",
       "sni": "uae.unixzone.us",
-      "country": "🌍",
-      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🏳[openproxylist.com] vless-",
-      "ps": "🏳[openproxylist.com] vless-",
+      "country": "AE",
+      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪[openproxylist.com] vless-AE",
+      "ps": "🇦🇪[openproxylist.com] vless-AE",
       "behindCF": false
     },
     {
