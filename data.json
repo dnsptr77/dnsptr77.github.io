@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T01:19:57.730Z",
+  "updatedAt": "2026-12-02T01:30:26.787Z",
   "total": 9,
-  "active": 5,
+  "active": 3,
   "configs": [
     {
       "type": "vless",
@@ -40,32 +40,6 @@
       "country": "🌍",
       "raw": "trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#🏳[openproxylist.com] trojan-",
       "ps": "🏳[openproxylist.com] trojan-",
-      "behindCF": false
-    },
-    {
-      "type": "vless",
-      "server": "84.235.244.108",
-      "port": 22573,
-      "tls": false,
-      "net": "ws",
-      "host": "uae.unixzone.us",
-      "sni": "uae.unixzone.us",
-      "country": "AE",
-      "raw": "vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪[openproxylist.com] vless-AE",
-      "ps": "🇦🇪[openproxylist.com] vless-AE",
-      "behindCF": false
-    },
-    {
-      "type": "vmess",
-      "server": "m.cnmjin.net",
-      "port": 16622,
-      "tls": false,
-      "net": "ws",
-      "host": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
-      "sni": "3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com",
-      "country": "HK",
-      "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6Im0uY25tamluLm5ldCIsInBvcnQiOjE2NjIyLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoiIiwiaWQiOiJiNDlhZjhjOS0wY2YxLTQyMTItOGVkOC0zNWI3MGQ5ZjJjZjQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJob3N0IjoiMzQxNmNiZTU3YjdjNTI3MzM3MjE4NTlkNGUyM2JlMzkubW9iZ3NsYi50YmNhY2hlLmNvbSIsInBhdGgiOiJcLyJ9",
-      "ps": "🇭🇰[openproxylist.com] vmess-HK",
       "behindCF": false
     }
   ]
