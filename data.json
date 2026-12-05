@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T05:38:34.572Z",
+  "updatedAt": "2026-12-05T05:48:45.627Z",
   "total": 17,
-  "active": 5,
+  "active": 4,
   "configs": [
     {
       "type": "vless",
@@ -53,19 +53,6 @@
       "country": "HK",
       "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6IjQ3Ljg2LjkwLjMxIiwicG9ydCI6NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiIyMzRhODA0MS0yYjRkLTQ0YTMtYThkOC01MjNjYmZkNThkYzQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJieXd4ZGhpcnFramo4eGF6LnYuM2Rucy52aXAiLCJob3N0IjoiYnl3eGRoaXJxa2pqOHhhei52LjNkbnMudmlwIiwicGF0aCI6Ilwvd3Mtdm1lc3MifQ==",
       "ps": "🇭🇰[openproxylist.com] vmess-HK",
-      "behindCF": false
-    },
-    {
-      "type": "vmess",
-      "server": "168.138.43.75",
-      "port": 80,
-      "tls": false,
-      "net": "ws",
-      "host": "None",
-      "sni": "None",
-      "country": "🌍",
-      "raw": "vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJOb25lIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL2NjdHYxMy5tM3U4IiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJcdWQ4M2NcdWRmZjNbb3BlbnByb3h5bGlzdC5jb21dIHZtZXNzLSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
-      "ps": "🏳[openproxylist.com] vmess-",
       "behindCF": false
     }
   ]
