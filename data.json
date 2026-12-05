@@ -1,47 +1,8 @@
 {
-  "updatedAt": "2026-12-05T05:17:53.441Z",
+  "updatedAt": "2026-12-05T05:28:27.785Z",
   "total": 17,
-  "active": 5,
+  "active": 2,
   "configs": [
-    {
-      "type": "vless",
-      "server": "xray-c02-3pkt1e.cranl.net",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "xray-c02-3pkt1e.cranl.net",
-      "sni": "xray-c02-3pkt1e.cranl.net",
-      "country": "DE",
-      "raw": "vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?&security=tls&fp=chrome&sni=xray-c02-3pkt1e.cranl.net&type=ws&headerType=none&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#🇩🇪[openproxylist.com] vless-DE",
-      "ps": "🇩🇪[openproxylist.com] vless-DE",
-      "behindCF": false
-    },
-    {
-      "type": "vless",
-      "server": "cdn.plumstatic.com",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "cdn.plumstatic.com",
-      "sni": "cdn.plumstatic.com",
-      "country": "SG",
-      "raw": "vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn.plumstatic.com&type=ws&headerType=none&host=cdn.plumstatic.com&path=%2Fws#🇸🇬[openproxylist.com] vless-SG",
-      "ps": "🇸🇬[openproxylist.com] vless-SG",
-      "behindCF": true
-    },
-    {
-      "type": "trojan",
-      "server": "104.18.35.86",
-      "port": 2096,
-      "tls": true,
-      "net": "ws",
-      "host": "321dfbc6.uir-9i6.pages.dev",
-      "sni": "321dfbc6.uir-9i6.pages.dev",
-      "country": "SG",
-      "raw": "trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#🇸🇬[openproxylist.com] trojan-SG",
-      "ps": "🇸🇬[openproxylist.com] trojan-SG",
-      "behindCF": true
-    },
     {
       "type": "vmess",
       "server": "47.86.90.31",
