@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-05T05:59:12.594Z",
-  "total": 17,
-  "active": 1,
-  "configs": [
-    {
-      "type": "vless",
-      "server": "xray-c02-3pkt1e.cranl.net",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "xray-c02-3pkt1e.cranl.net",
-      "sni": "xray-c02-3pkt1e.cranl.net",
-      "country": "DE",
-      "raw": "vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?&security=tls&fp=chrome&sni=xray-c02-3pkt1e.cranl.net&type=ws&headerType=none&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#🇩🇪[openproxylist.com] vless-DE",
-      "ps": "🇩🇪[openproxylist.com] vless-DE",
-      "behindCF": false
-    }
-  ]
+  "updatedAt": "2026-12-05T06:08:47.937Z",
+  "total": 11,
+  "active": 0,
+  "configs": []
 }
