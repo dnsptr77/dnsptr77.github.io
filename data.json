@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-05T04:16:26.362Z",
+  "updatedAt": "2026-12-05T04:26:38.508Z",
   "total": 15,
-  "active": 0,
-  "configs": []
+  "active": 1,
+  "configs": [
+    {
+      "type": "vless",
+      "server": "194.147.173.117",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "uk1.connectsuite.org",
+      "sni": "uk1.connectsuite.org",
+      "country": "GB",
+      "raw": "vless://fda89998-7e9a-4494-857a-cd0d00661b58@194.147.173.117:443?&security=tls&fp=chrome&sni=uk1.connectsuite.org&type=ws&headerType=none&host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws#🇬🇧[openproxylist.com] vless-GB",
+      "ps": "🇬🇧[openproxylist.com] vless-GB",
+      "behindCF": false
+    }
+  ]
 }
