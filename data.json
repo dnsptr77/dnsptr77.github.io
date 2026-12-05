@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05T05:48:45.627Z",
+  "updatedAt": "2026-12-05T05:59:12.594Z",
   "total": 17,
-  "active": 4,
+  "active": 1,
   "configs": [
     {
       "type": "vless",
@@ -14,45 +14,6 @@
       "country": "DE",
       "raw": "vless://7c2e9f41-a6d8-4b3e-8f5c-2d19e6a4b370@xray-c02-3pkt1e.cranl.net:443?&security=tls&fp=chrome&sni=xray-c02-3pkt1e.cranl.net&type=ws&headerType=none&host=xray-c02-3pkt1e.cranl.net&path=%2Fvless#🇩🇪[openproxylist.com] vless-DE",
       "ps": "🇩🇪[openproxylist.com] vless-DE",
-      "behindCF": false
-    },
-    {
-      "type": "vless",
-      "server": "cdn.plumstatic.com",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "cdn.plumstatic.com",
-      "sni": "cdn.plumstatic.com",
-      "country": "SG",
-      "raw": "vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn.plumstatic.com&type=ws&headerType=none&host=cdn.plumstatic.com&path=%2Fws#🇸🇬[openproxylist.com] vless-SG",
-      "ps": "🇸🇬[openproxylist.com] vless-SG",
-      "behindCF": true
-    },
-    {
-      "type": "trojan",
-      "server": "104.18.35.86",
-      "port": 2096,
-      "tls": true,
-      "net": "ws",
-      "host": "321dfbc6.uir-9i6.pages.dev",
-      "sni": "321dfbc6.uir-9i6.pages.dev",
-      "country": "SG",
-      "raw": "trojan://123456@104.18.35.86:2096?allowInsecure=1&sni=321dfbc6.uir-9i6.pages.dev&type=ws&host=321dfbc6.uir-9i6.pages.dev&path=/#🇸🇬[openproxylist.com] trojan-SG",
-      "ps": "🇸🇬[openproxylist.com] trojan-SG",
-      "behindCF": true
-    },
-    {
-      "type": "vmess",
-      "server": "47.86.90.31",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "bywxdhirqkjj8xaz.v.3dns.vip",
-      "sni": "bywxdhirqkjj8xaz.v.3dns.vip",
-      "country": "HK",
-      "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVkXHVkODNjXHVkZGYwW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ISyIsImFkZCI6IjQ3Ljg2LjkwLjMxIiwicG9ydCI6NDQzLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiIyMzRhODA0MS0yYjRkLTQ0YTMtYThkOC01MjNjYmZkNThkYzQiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJzbmkiOiJieXd4ZGhpcnFramo4eGF6LnYuM2Rucy52aXAiLCJob3N0IjoiYnl3eGRoaXJxa2pqOHhhei52LjNkbnMudmlwIiwicGF0aCI6Ilwvd3Mtdm1lc3MifQ==",
-      "ps": "🇭🇰[openproxylist.com] vmess-HK",
       "behindCF": false
     }
   ]
