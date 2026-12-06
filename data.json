@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T16:04:42.538Z",
+  "updatedAt": "2026-12-06T16:14:51.784Z",
   "total": 8,
-  "active": 5,
+  "active": 4,
   "configs": [
     {
       "type": "vless",
@@ -14,19 +14,6 @@
       "country": "TH",
       "raw": "vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?sni=d18hybc8il36ui.cloudfront.net&type=ws&host=d18hybc8il36ui.cloudfront.net&path=/zaya#🇹🇭[openproxylist.com] vless-TH",
       "ps": "🇹🇭[openproxylist.com] vless-TH",
-      "behindCF": false
-    },
-    {
-      "type": "vless",
-      "server": "wallweb-f078.shipzo.tech",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "wallweb-f078.shipzo.tech",
-      "sni": "wallweb-f078.shipzo.tech",
-      "country": "🌍",
-      "raw": "vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?&security=tls&fp=chrome&sni=wallweb-f078.shipzo.tech&type=ws&headerType=none&host=wallweb-f078.shipzo.tech&path=%2Fvless#🏳[openproxylist.com] vless-",
-      "ps": "🏳[openproxylist.com] vless-",
       "behindCF": false
     },
     {
