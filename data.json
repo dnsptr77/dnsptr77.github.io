@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T12:31:25.027Z",
+  "updatedAt": "2026-12-08T12:41:21.865Z",
   "total": 6,
-  "active": 3,
+  "active": 5,
   "configs": [
     {
       "type": "vmess",
@@ -30,6 +30,19 @@
       "behindCF": false
     },
     {
+      "type": "vmess",
+      "server": "avgobeat.org",
+      "port": 443,
+      "tls": true,
+      "net": "ws",
+      "host": "avgobeat.org",
+      "sni": "avgobeat.org",
+      "country": "DE",
+      "raw": "vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhW29wZW5wcm94eWxpc3QuY29tXSB2bWVzcy1ERSIsImFkZCI6ImF2Z29iZWF0Lm9yZyIsInBvcnQiOiI0NDMiLCJ0eXBlIjoibm9uZSIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6IlwvbGlua3Z3cyIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "ps": "🇩🇪[openproxylist.com] vmess-DE",
+      "behindCF": false
+    },
+    {
       "type": "vless",
       "server": "www.hcaptcha.com",
       "port": 80,
@@ -40,6 +53,19 @@
       "country": "SG",
       "raw": "vless://33ad0b97-01c5-48b0-8530-440b90e756aa@www.hcaptcha.com:80?&type=ws&headerType=none&host=worker3.faniw6556.workers.dev&path=%2FZSwEHuFy9lC7zgDp#🇸🇬[openproxylist.com] vless-SG",
       "ps": "🇸🇬[openproxylist.com] vless-SG",
+      "behindCF": false
+    },
+    {
+      "type": "vmess",
+      "server": "168.138.43.75",
+      "port": 80,
+      "tls": false,
+      "net": "ws",
+      "host": "None",
+      "sni": "None",
+      "country": "🌍",
+      "raw": "vmess://eyJhZGQiOiIxNjguMTM4LjQzLjc1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJOb25lIiwiaWQiOiIxMWMzNjI3Zi0zMWU4LTQ2OTUtZGZiZC0zNDA3NmUyZjFmNWQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiJcL2NjdHYxMy5tM3U4IiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJcdWQ4M2NcdWRmZjNbb3BlbnByb3h5bGlzdC5jb21dIHZtZXNzLSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "ps": "🏳[openproxylist.com] vmess-",
       "behindCF": false
     }
   ]
