@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-09T06:04:49.981Z",
+  "updatedAt": "2026-12-09T06:15:02.539Z",
   "total": 17,
-  "active": 1,
-  "configs": [
-    {
-      "type": "vless",
-      "server": "31.77.131.6",
-      "port": 443,
-      "tls": true,
-      "net": "ws",
-      "host": "nl6.mmgse.dynv6.net",
-      "sni": "nl6.mmgse.dynv6.net",
-      "country": "NL",
-      "raw": "vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?&security=tls&fp=firefox&alpn=http%2F1.1&sni=nl6.mmgse.dynv6.net&type=ws&headerType=none&host=nl6.mmgse.dynv6.net&path=%2Fe7b3f2a1#🇳🇱[openproxylist.com] vless-NL",
-      "ps": "🇳🇱[openproxylist.com] vless-NL",
-      "behindCF": false
-    }
-  ]
+  "active": 0,
+  "configs": []
 }
