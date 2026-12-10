@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T05:39:38.585Z",
+  "updatedAt": "2026-12-10T05:46:05.437Z",
   "total": 18,
-  "active": 4,
+  "active": 5,
   "configs": [
     {
       "type": "vless",
@@ -28,6 +28,19 @@
       "raw": "vless://c29d39bd-92a4-45db-bb61-56013998617c@104.18.109.147:2052?type=ws&host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com&path=/Telegram-XV2ry2?ed=2048#🇸🇬[openproxylist.com] vless-SG",
       "ps": "🇸🇬[openproxylist.com] vless-SG",
       "behindCF": true
+    },
+    {
+      "type": "vless",
+      "server": "uspanel.unixzone.us",
+      "port": 30016,
+      "tls": false,
+      "net": "ws",
+      "host": "uspanel.unixzone.us",
+      "sni": "uspanel.unixzone.us",
+      "country": "US",
+      "raw": "vless://03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a@uspanel.unixzone.us:30016?sni=uspanel.unixzone.us&type=ws&host=uspanel.unixzone.us&path=/usserver#🇺🇸[openproxylist.com] vless-US",
+      "ps": "🇺🇸[openproxylist.com] vless-US",
+      "behindCF": false
     },
     {
       "type": "vless",
